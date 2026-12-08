@@ -16,7 +16,7 @@ everyone healthy scores 95% accuracy and catches nobody, so accuracy is the wron
 | `make_figures.py` | Regenerates the two figures in `figures/` |
 
 ```bash
-pip install numpy pandas scikit-learn joblib
+pip install numpy pandas scikit-learn matplotlib joblib
 python threshold_experiment.py
 python shipped_model_cv.py      # also writes gridsearch_results.csv (audit trail)
 python make_figures.py
